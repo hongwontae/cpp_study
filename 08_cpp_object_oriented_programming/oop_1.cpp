@@ -49,7 +49,16 @@ int main(void) {
 	//student2.copy_from(student);
 	//student2.print_all();
 
-	fraction_oop_test();
+	//fraction_oop_test();
+	//oop_test_2();
+	//oop_test3();
+	//oop_test_5();
+	//oop_test_6();
+	//oop_test_8();
+	//oop_test_9();
+	//oop_test_10();
+	//oop_test_12();
+	oop_test_13();
 
 	return 0;
 }

@@ -1,2 +1,11 @@
 #pragma once
 int fraction_oop_test();
+int oop_test_2();
+int oop_test3();
+int oop_test_5();
+int oop_test_6();
+int oop_test_8();
+int oop_test_9();
+int oop_test_10();
+int oop_test_12();
+int oop_test_13();

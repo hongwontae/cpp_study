@@ -140,10 +140,23 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="oop_1.cpp" />
+    <ClCompile Include="oop_11.cpp" />
+    <ClCompile Include="oop_12.cpp" />
+    <ClCompile Include="oop_13.cpp" />
+    <ClCompile Include="oop_14.cpp" />
     <ClCompile Include="oop_2.cpp" />
+    <ClCompile Include="oop_3.cpp" />
+    <ClCompile Include="oop_4.cpp" />
+    <ClCompile Include="oop_5.cpp" />
+    <ClCompile Include="oop_6.cpp" />
+    <ClCompile Include="oop_7.cpp" />
+    <ClCompile Include="oop_8.cpp" />
+    <ClCompile Include="oop_test_10.cpp" />
+    <ClCompile Include="student_test.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="oop_test.h" />
+    <ClInclude Include="student.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
