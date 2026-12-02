@@ -10,4 +10,6 @@
   <Project Path="05_arr_string_pointer_reference/05_arr_string_pointer_reference.vcxproj" Id="5c746b93-576c-49fd-8350-7bea20afd323" />
   <Project Path="07_function/07_function.vcxproj" Id="4e0233b4-916d-43c3-8cc8-027c59e58d78" />
   <Project Path="08_cpp_object_oriented_programming/08_cpp_object_oriented_programming.vcxproj" Id="55b70dc3-c2de-476a-b337-856570ac807f" />
+  <Project Path="09_operator_overloading/09_operator_overloading.vcxproj" Id="75074e7e-6bb9-4cff-b533-8d7679e290bd" />
+  <Project Path="10_object_relationship/10_object_relationship.vcxproj" Id="600fc226-9d6a-418e-a6de-868556b52d3a" />
 </Solution>
