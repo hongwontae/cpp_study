@@ -140,6 +140,7 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="1_composition.cpp" />
+    <ClCompile Include="2_aggregation.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="monster_position.h" />
     <ClCompile Include="total_header.h" />

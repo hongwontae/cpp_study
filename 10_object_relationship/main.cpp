@@ -4,7 +4,7 @@
 
 int main() {
 
-	composition_test();
+	//composition_test();
 	
 	return 0;
 }
